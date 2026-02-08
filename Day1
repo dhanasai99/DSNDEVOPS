@@ -1,1 +1,57 @@
-what is  DEVOPS
+-------------------------Devops  with AWS  notes Day 1-----------------------
+---------------------------Linux 
+---- create a EC2  instance  from AWS  AMI (Amazon machine inmage)  to  pratice basic comands
+steps:
+pre-requities
+1.AWS Free tier account
+2. client (   Mobbaxterm, gitbash, mac terminal)
+
+3. Before  launching EC2  instance we need to create private  key  usinf ssh  alogortitm to secure  our VM ( virtaul machine)
+-- open client and go to designated folder 
+-- here  I am   using gitbash and my  folder structure  is /c/devops/daws-86s
+-- command - > ssh-keygen -f daws-86s
+note: two  file  will  be created one is pub and another is private wee need  to  use private keep
+
+4. login to AWS with root User account  
+
+--  search  for Key-pair inside EC2 service and import the key we previously genarated and save
+5. create a security  group
+6 . launch  EC2 instance  with AMI and t2 or t3 micro  CPU after EC2 is allocated copy the public  key login usinf clien soft ware
+-- command:  ssh -i daws-86s ec2-user@<ipaddress>
+you will  be logged  in successfully
+
+--------------------------------------------------------------------Now  some commands to pratice------------------------------------------------------------------------------------
+pwd		-> to print current  directory
+cd  	->  change  directory
+ls 		->  list all  files
+uname 	->  print  user and machine details
+sudo su ->  to get root user access
+rep -> search the text inside file
+
+grep <word-to-search> <file-name>
+
+grep -n -> line number
+grep -c -> count of lines the word occured
+grep -i -> ignore the case
+grep -v -> invert, non matching lines
+
+wget <url> -> Downloads the file
+curl <url> -> print the information on the screen
+
+https://raw.githubusercontent.com/daws-86s/notes/refs/heads/main/session-02.txt
+
+printf Hello World
+
+echo "Hello World"
+
+cut command can delimit the text and give us the required fragment
+
+awk -F "/" '{print $1F}'
+
+sudo su - -> I will land into root user home directory
+sudo su -> land into same directory as root
+
+
+
+
+
